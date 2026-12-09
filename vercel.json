@@ -1,0 +1,24 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/((?!favicon\\.ico|robots\\.txt|Kazi-Abu-Raihan-PIIPLC_HO_MISC_OMP-Pyment-Money-Receipt\\.pdf).*)",
+      "destination": "/Kazi-Abu-Raihan-PIIPLC_HO_MISC_OMP-Pyment-Money-Receipt.pdf"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/((?!favicon\\.ico|robots\\.txt).*)",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/pdf"
+        },
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Kazi Abu Raihan PIIPLC_HO_MISC_OMP-Pyment Money Receipt.pdf\""
+        }
+      ]
+    }
+  ]
+}
